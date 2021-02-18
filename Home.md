@@ -1,28 +1,26 @@
-h2. Description
+## Description
 
 Unicode methods for Ruby.
 
-h2. Installation
- 
-<pre>gem install notation</pre>
+## Installation
+`gem install notation`
 
-h2. Synopsis
-
-<pre>
+## Synopsis
+```ruby
 # Run with -Ku
 require 'notation'
 
 λ { puts "hello" } # => "Hello"
 ∑ [1,2,3]          # => 6
 √ 49               # => 7.0
-</pre>
+```
 
-h2. Author's Notes
+## Author's Notes
 
 This library was inspired by the programming language Fortress, an offshoot
 of Fortran, created by Sun. Fortress supports unicode operators baked into
 the language.
 
-h2. Author
+## Author
 
 Daniel Berger
