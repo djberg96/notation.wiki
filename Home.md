@@ -21,6 +21,8 @@ This library was inspired by the programming language Fortress, an offshoot
 of Fortran, created by Sun. Fortress supports unicode operators baked into
 the language.
 
+https://en.wikipedia.org/wiki/Fortress_(programming_language)
+
 ## Author
 
 Daniel Berger
