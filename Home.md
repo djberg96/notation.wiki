@@ -29,7 +29,7 @@ The default branch is now "πρῶτον" instead of "master". This was in part 
 
 For those wondering, it's ancient Greek for "first", "foremost" or "prime". With my background in Ancient History I chose this partly because I thought it was an appropriate name for the 'main' branch, but partly because of my memories of graduate school. Specifically, we read Aristotle's _Poetics_ in ancient Greek, and part of the introduction came to mind:
 
-`"λέγωμεν ἀρξάμενοι κατὰ φύσιν πρῶτον ἀπὸ τῶν πρώτων."`
+`"λέγωμεν ἀρξάμενοι κατὰ φύσιν πρῶτον ἀπὸ τῶν πρώτων"`
   - Let us begin, according to first principles, at the beginning.
 
 ## Author
