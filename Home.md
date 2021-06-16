@@ -18,7 +18,7 @@ require 'notation'
 ## Author's Notes
 
 This library was inspired by the (now dead) programming language Fortress, an offshoot
-of Fortran, created by Sun. Fortress supports unicode operators baked into
+of Fortran, created by (also dead) Sun Microsystems. Fortress supports unicode operators baked into
 the language.
 
 https://en.wikipedia.org/wiki/Fortress_(programming_language)
