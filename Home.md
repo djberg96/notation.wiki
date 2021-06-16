@@ -17,7 +17,7 @@ require 'notation'
 
 ## Author's Notes
 
-This library was inspired by the programming language Fortress, an offshoot
+This library was inspired by the (now dead) programming language Fortress, an offshoot
 of Fortran, created by Sun. Fortress supports unicode operators baked into
 the language.
 
